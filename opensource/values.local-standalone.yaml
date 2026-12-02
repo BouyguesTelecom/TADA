@@ -35,7 +35,7 @@ delegatedStorage:
     storageMethod: 'STANDALONE'
 
 nginx:
-    imageName: bitnami/nginx:latest
+    imageName: nginx:1.31.10-alpine
     serviceName: nginx-service
     resources:
         requests:
