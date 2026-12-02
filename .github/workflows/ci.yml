@@ -3,7 +3,7 @@ name: CI Docker and Helm
 on:
   push:
     branches:
-      - security/certfr-2026-ale-017
+      - main
 
 env:
   IMAGE_NAME: bouyguestelecom/tada
