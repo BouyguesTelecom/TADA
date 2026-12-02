@@ -53,7 +53,7 @@ s3:
                 storage: 500Mi
 
 nginx:
-    imageName: nginx:1.31.9-alpine
+    imageName: nginx:1.31.10-alpine
     serviceName: nginx-service
     resources:
         requests:
